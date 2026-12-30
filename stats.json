@@ -1,0 +1,48 @@
+{
+ "repo": "24000-trails-apis-for-agents-by-agentpopulation",
+ "title": "Trails API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 24785,
+ "unique_urls": 24785,
+ "services": 4464,
+ "formats": {
+  "json": 24584,
+  "geojson": 90,
+  "xml": 82,
+  "csv": 29
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 11558,
+  "Government & Open Data": 8950,
+  "Transport & Mobility": 1647,
+  "Hydrology & Oceans": 946,
+  "Environment": 713,
+  "Hazards": 301,
+  "Weather & Climate": 257,
+  "Energy": 162,
+  "Statistics & Economy": 67,
+  "Health": 52,
+  "Aviation": 50,
+  "Maritime": 47,
+  "Science": 27,
+  "Finance": 8
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `trail, trails, hiking, sentier`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Trails_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 24785
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
